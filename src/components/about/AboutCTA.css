@@ -1,0 +1,48 @@
+.about-cta-section {
+  padding: 50px 0;
+  background-color: var(--bg-cream);
+}
+
+.about-cta-banner {
+  background-color: var(--primary);
+  border-radius: 40px;
+  padding: 5rem 3rem;
+  text-align: center;
+  color: white;
+}
+
+.about-cta-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.about-cta-desc {
+  font-size: 1.125rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.about-cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.about-cta-actions .btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 576px) {
+  .about-cta-banner {
+    padding: 3rem 1.5rem;
+    border-radius: 20px;
+  }
+  .about-cta-actions {
+    flex-direction: column;
+  }
+}

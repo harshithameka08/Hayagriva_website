@@ -1,0 +1,54 @@
+.about-mv {
+  padding: 50px 0;
+  background-color: var(--bg-cream);
+}
+
+.mv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.mv-card {
+  padding: 4rem 3rem;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mission-card {
+  background-color: var(--secondary);
+}
+
+.vision-card {
+  background-color: var(--primary);
+}
+
+.mv-tag {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+
+.mv-title {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.mv-desc {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+  .mv-grid {
+    grid-template-columns: 1fr;
+  }
+}

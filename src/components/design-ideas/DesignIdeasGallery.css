@@ -1,0 +1,194 @@
+.premium-gallery-section {
+  padding: 60px 0 40px;
+  background-color: #fff;
+}
+
+.premium-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.premium-header h2 {
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+  font-family: "Playfair Display", serif;
+}
+
+.premium-header p {
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.premium-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 4rem;
+}
+
+.premium-filter-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #999;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.premium-filter-btn:hover,
+.premium-filter-btn.active {
+  color: var(--secondary);
+}
+
+.premium-filter-btn::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.premium-filter-btn.active::after,
+.premium-filter-btn:hover::after {
+  width: 100%;
+}
+
+.premium-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 1.5rem;
+}
+
+.premium-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.premium-card-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.premium-card.size-large { grid-column: span 2; grid-row: span 2; }
+.premium-card.size-tall { grid-column: span 1; grid-row: span 2; }
+.premium-card.size-wide { grid-column: span 2; grid-row: span 1; }
+.premium-card.size-medium { grid-column: span 1; grid-row: span 1; }
+
+.premium-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.premium-card:hover .premium-image {
+  transform: scale(1.08);
+}
+
+.premium-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.2) 50%, transparent 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 2rem;
+  opacity: 0.85;
+  transition: opacity 0.4s ease;
+}
+
+.premium-card:hover .premium-overlay { opacity: 1; }
+
+.premium-content {
+  color: white;
+  transform: translateY(10px);
+  transition: transform 0.4s ease;
+}
+
+.premium-card:hover .premium-content { transform: translateY(0); }
+
+.premium-category {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+}
+
+.premium-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.size-large .premium-title { font-size: 2.25rem; }
+
+.premium-tags { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.premium-tag { font-size: 0.85rem; color: var(--primary); position: relative; }
+.premium-tag:not(:last-child)::after {
+  content: '•';
+  position: absolute;
+  right: -10px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.premium-action-btn {
+  background: white;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--secondary);
+  cursor: pointer;
+  transform: scale(0) rotate(-45deg);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.premium-card:hover .premium-action-btn {
+  transform: scale(1) rotate(0deg);
+}
+
+.premium-action-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .premium-grid { grid-template-columns: repeat(2, 1fr); }
+  .premium-card.size-large, .premium-card.size-wide { grid-column: span 2; }
+}
+
+@media (max-width: 768px) {
+  .premium-grid { grid-template-columns: 1fr; grid-auto-rows: 300px; }
+  .premium-card { grid-column: span 1 !important; grid-row: span 1 !important; }
+  .premium-filters { gap: 1rem; }
+  .premium-header h2 { font-size: 2.5rem; }
+}

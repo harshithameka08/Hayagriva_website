@@ -1,0 +1,121 @@
+.footer {
+  background-color: var(--bg-gray);
+  padding: 20px 0 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.footer-text {
+  color: var(--text-muted);
+  line-height: 1.4;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+  max-width: 260px;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: white;
+  color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.social-links a:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.footer-col h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 0.6rem;
+}
+
+.footer-links, .contact-info {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.contact-info li {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.contact-info li .text-primary {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-info a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.contact-info a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  padding: 0.6rem 0;
+  text-align: left;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

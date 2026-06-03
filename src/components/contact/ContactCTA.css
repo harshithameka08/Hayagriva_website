@@ -1,0 +1,81 @@
+.contact-cta-section {
+  padding: 0 0 80px;
+  background-color: #fff;
+}
+
+.contact-cta-box {
+  background-color: var(--primary);
+  border-radius: 40px;
+  padding: 5rem 3rem;
+  text-align: center;
+  color: white;
+}
+
+.contact-cta-box h2 {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.contact-cta-box p {
+  font-size: 1.05rem;
+  opacity: 0.9;
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.contact-cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.contact-cta-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.btn-white {
+  background-color: white;
+  color: var(--primary);
+  border: 2px solid white;
+}
+
+.btn-white:hover {
+  background-color: transparent;
+  color: white;
+}
+
+.btn-outline-white {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-outline-white:hover {
+  background-color: white;
+  color: var(--primary);
+}
+
+@media (max-width: 576px) {
+  .contact-cta-box {
+    padding: 3rem 1.5rem;
+    border-radius: 24px;
+  }
+  .contact-cta-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

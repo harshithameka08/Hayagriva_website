@@ -1,0 +1,304 @@
+.idea-details-page {
+  background-color: #fff;
+}
+
+/* Hero Section */
+.idea-details-hero {
+  padding: 90px 0 90px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-start;
+  margin-top: 102px; /* Header offset */
+  position: relative;
+}
+
+.idea-details-hero .container {
+  width: 100%;
+}
+
+.idea-hero-content {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin: 0;
+}
+
+.idea-back-btn {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  background: rgba(255,255,255,0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.idea-back-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.idea-category-tag {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.idea-hero-title {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+
+.idea-hero-subtitle {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Content Section */
+.idea-details-content {
+  padding: 60px 0;
+  background-color: #faf8f5;
+}
+
+.idea-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+/* Editorial Layout */
+.philosophy-premium {
+  padding-top: 1rem;
+  margin-bottom: 3rem;
+}
+
+.editorial-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.philosophy-header h2,
+.elements-header h2 {
+  font-size: 3rem;
+  color: var(--secondary);
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  margin-bottom: 2.5rem;
+  line-height: 1.1;
+}
+
+.philosophy-content p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 2;
+  font-weight: 300;
+}
+
+.drop-cap {
+  float: left;
+  font-size: 5.5rem;
+  line-height: 0.7;
+  padding-top: 0.5rem;
+  padding-right: 1rem;
+  color: var(--primary);
+  font-family: "Playfair Display", serif;
+}
+
+.elements-premium {
+  padding-top: 1rem;
+}
+
+.premium-features-vertical {
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-feature-row {
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: transform 0.3s ease;
+}
+
+.editorial-feature-row:first-child {
+  border-top: 1px solid #f0f0f0;
+}
+
+.editorial-feature-row:hover {
+  transform: translateX(10px);
+}
+
+.editorial-feature-num {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: 600;
+  width: 50px;
+  flex-shrink: 0;
+}
+
+.editorial-feature-line {
+  height: 1px;
+  background-color: var(--primary);
+  width: 30px;
+  margin-right: 2rem;
+  opacity: 0.5;
+  transition: width 0.3s ease;
+}
+
+.editorial-feature-row:hover .editorial-feature-line {
+  width: 50px;
+  opacity: 1;
+}
+
+.editorial-feature-text {
+  font-size: 1.2rem;
+  color: var(--secondary);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Sidebar */
+.idea-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.idea-sidebar-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.idea-sidebar-card:not(.subtle-card):hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.idea-sidebar-card.subtle-card {
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  box-shadow: none;
+}
+
+.idea-sidebar-card h3 {
+  font-size: 1.5rem;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+.idea-sidebar-card p {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.btn-full {
+  width: 100%;
+  display: block;
+}
+
+.specs-card {
+  background: var(--secondary);
+  color: white;
+  text-align: left;
+}
+
+.specs-card h3 {
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-specs-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sidebar-specs-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.spec-label {
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+.spec-value {
+  font-weight: 600;
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .idea-content-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .premium-features-vertical {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .idea-details-hero {
+    padding: 120px 0 60px;
+    min-height: 50vh;
+  }
+  .idea-details-content {
+    padding: 60px 0;
+  }
+  .idea-main-text h2 {
+    font-size: 2rem;
+  }
+  .idea-main-text p, .idea-features-list li {
+    font-size: 1.1rem;
+  }
+  .idea-back-btn {
+    top: 20px;
+    left: 20px;
+  }
+}

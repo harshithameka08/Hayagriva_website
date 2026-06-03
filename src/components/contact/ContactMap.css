@@ -1,0 +1,10 @@
+.contact-map-section {
+  padding: 0 0 60px;
+  background-color: #fff;
+}
+
+.map-wrapper {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}

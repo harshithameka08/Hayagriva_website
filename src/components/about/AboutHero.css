@@ -1,0 +1,39 @@
+.about-hero {
+  position: relative;
+  background-image: linear-gradient(rgba(17, 24, 39, 0.35), rgba(17, 24, 39, 0.55)), url('/images/about_interior_3_1780385064092.png');
+  background-size: cover;
+  background-position: center;
+  padding: 60px 0;
+  margin-top: 102px;
+  color: white;
+}
+
+.about-hero-content {
+  max-width: 800px;
+  margin-right: auto;
+  text-align: left;
+}
+
+.about-hero-tag {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.about-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.about-hero-subtitle {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  opacity: 0.9;
+  max-width: 650px;
+}

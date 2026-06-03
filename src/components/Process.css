@@ -1,0 +1,104 @@
+.process {
+  padding: 50px 0;
+  background-color: var(--bg-white);
+}
+
+.process-timeline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 4rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.process-step {
+  flex: 0 0 calc(33.333% - 1.5rem);
+  text-align: center;
+  position: relative;
+  padding: 3rem 2rem;
+  background-color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+
+.process-step:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.process-step:hover .step-icon-wrapper {
+  transform: scale(1.15) rotate(5deg);
+}
+
+.process-step:hover .step-number {
+  color: var(--primary);
+  opacity: 0.15;
+  transform: scale(1.1);
+}
+
+.step-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #f4f4f4;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  z-index: 0;
+  line-height: 1;
+  transition: all 0.4s ease;
+}
+
+.step-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  position: relative;
+  z-index: 10;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.process-step:nth-child(1) .step-icon-wrapper { background-color: #3b82f6; } /* Blue */
+.process-step:nth-child(2) .step-icon-wrapper { background-color: #ea580c; } /* Orange */
+.process-step:nth-child(3) .step-icon-wrapper { background-color: #f59e0b; } /* Yellow */
+.process-step:nth-child(4) .step-icon-wrapper { background-color: #1e293b; } /* Dark Slate */
+.process-step:nth-child(5) .step-icon-wrapper { background-color: #10b981; } /* Green */
+
+.step-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 10;
+}
+
+.step-description {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  position: relative;
+  z-index: 10;
+}
+
+@media (max-width: 992px) {
+  .process-step {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .process-step {
+    flex: 0 0 100%;
+  }
+}
