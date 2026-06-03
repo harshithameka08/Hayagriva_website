@@ -200,9 +200,6 @@
   .hero-main-image {
     height: 500px;
   }
-  .floating-card {
-    display: none;
-  }
   .stats-bar {
     padding: 1.5rem;
     flex-wrap: wrap;
@@ -224,11 +221,56 @@
   .hero-actions {
     justify-content: center;
   }
+  .hero-image-wrapper {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .hero-main-image {
+    height: 400px;
+  }
+  .floating-card {
+    padding: 0.65rem 1rem;
+    gap: 0.75rem;
+    border-radius: 12px;
+  }
+  .floating-card h4 {
+    font-size: 0.95rem;
+  }
+  .floating-card p {
+    font-size: 0.75rem;
+  }
+  .card-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .top-left {
+    top: 40px;
+    left: -15px; /* Reduced offset to prevent overflow */
+  }
+  .bottom-right {
+    bottom: 40px;
+    right: -15px; /* Reduced offset to prevent overflow */
+    animation-delay: 2s;
+  }
   .stats-bar-wrapper {
     margin-top: 2rem;
   }
   .stats-bar {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-main-image {
+    height: 320px;
+  }
+  .top-left {
+    top: 20px;
+    left: 10px; /* Keep card inside image boundaries on small phones */
+  }
+  .bottom-right {
+    bottom: 20px;
+    right: 10px; /* Keep card inside image boundaries on small phones */
   }
 }

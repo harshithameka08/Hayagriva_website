@@ -454,20 +454,29 @@
 
 @media (max-width: 768px) {
   .pd-hero {
-    padding: 60px 0 40px;
+    padding: 50px 0 40px;
     min-height: 35vh;
+    margin-top: 80px; /* Reduced offset for mobile headers */
   }
   
   .pd-hero-title {
-    font-size: 2.25rem;
+    font-size: 1.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .pd-hero-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.5;
   }
   
   .pd-back-btn {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
+    padding: 0.4rem 1rem;
+    font-size: 0.8rem;
   }
   
   .pd-specs-grid {
-    gap: 1.5rem;
+    gap: 1.25rem;
   }
   
   .pd-spec-item {
@@ -480,20 +489,21 @@
     padding: 40px 0;
   }
   
-  .pd-gallery-grid {
-    grid-template-columns: 1fr;
-    grid-auto-rows: 240px;
-    gap: 1rem;
-  }
-  
-  .pd-gallery-item.item-large {
-    grid-column: span 1;
-    grid-row: span 1;
-  }
-  
   .pd-other-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .pd-other-video-container {
+    height: 250px; /* Reduced height to keep layout compact and balanced on mobile */
+  }
+  
+  .pd-other-info {
+    padding: 1.25rem;
+  }
+
+  .pd-other-title {
+    font-size: 1.15rem;
   }
 }
 

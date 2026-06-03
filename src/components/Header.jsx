@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { ChevronDown, Home, Sparkles, ChefHat, Armchair, Bed, Archive, Layout, Layers, Eye, Lightbulb, PenTool, Palette, Wrench, Hammer, Building, Key, MessageSquare } from 'lucide-react';
+import { ChevronDown, Home, Sparkles, ChefHat, Armchair, Bed, Archive, Layout, Layers, Eye, Lightbulb, PenTool, Palette, Wrench, Hammer, Building, Key, MessageSquare, Menu, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import './Header.css';
 
@@ -12,9 +12,19 @@ const Header = ({ onOpenModal }) => {
   const isDesignIdeas = location.pathname.startsWith('/design-ideas');
   const isContact = location.pathname === '/contact';
   const [isMegaMenuOpen, setIsMegaMenuOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isMobileServicesOpen, setIsMobileServicesOpen] = useState(false);
+  const [isMobileResiOpen, setIsMobileResiOpen] = useState(false);
+  const [isMobileDesignOpen, setIsMobileDesignOpen] = useState(false);
+  const [isMobileSpecOpen, setIsMobileSpecOpen] = useState(false);
 
   useEffect(() => {
     setIsMegaMenuOpen(false);
+    setIsMobileMenuOpen(false);
+    setIsMobileServicesOpen(false);
+    setIsMobileResiOpen(false);
+    setIsMobileDesignOpen(false);
+    setIsMobileSpecOpen(false);
   }, [location.pathname]);
 
   return (
@@ -85,6 +95,105 @@ const Header = ({ onOpenModal }) => {
             <span className="phone-number">+91 96183 44086</span>
           </div>
           <button className="btn btn-consultation" onClick={onOpenModal}>CONSULTATION</button>
+        </div>
+
+        {/* Mobile Toggle Button */}
+        <button 
+          className="mobile-menu-toggle"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          aria-label="Toggle Menu"
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
+
+        {/* Mobile Navigation Drawer */}
+        <div className={`mobile-menu-drawer ${isMobileMenuOpen ? 'open' : ''}`}>
+          <ul className="mobile-nav-list">
+            <li><Link to="/" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Home</Link></li>
+            <li><Link to="/about" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>About Us</Link></li>
+            
+            {/* Collapsible Services dropdown inside mobile menu */}
+            <li className="mobile-dropdown-wrapper">
+              <div 
+                className="mobile-dropdown-header" 
+                onClick={() => setIsMobileServicesOpen(!isMobileServicesOpen)}
+              >
+                <span className={`mobile-nav-link ${isServices ? 'active' : ''}`}>Services</span>
+                <ChevronDown size={20} className={`mobile-dropdown-arrow ${isMobileServicesOpen ? 'rotated' : ''}`} />
+              </div>
+              
+              <div className={`mobile-submenu-container ${isMobileServicesOpen ? 'expanded' : ''}`}>
+                <ul className="mobile-category-list">
+                  
+                  {/* Category 1: Residential Interiors */}
+                  <li className="mobile-category-item">
+                    <div className="mobile-category-header" onClick={() => setIsMobileResiOpen(!isMobileResiOpen)}>
+                      <span>RESIDENTIAL INTERIORS</span>
+                      <ChevronDown size={16} className={`mobile-category-arrow ${isMobileResiOpen ? 'rotated' : ''}`} />
+                    </div>
+                    <div className={`mobile-sub-submenu-container ${isMobileResiOpen ? 'expanded' : ''}`}>
+                      <ul className="mobile-sub-submenu-list">
+                        <li><Link to="/services/full-home-interiors" onClick={() => setIsMobileMenuOpen(false)}>Full Home Interiors</Link></li>
+                        <li><Link to="/services/modular-kitchen-designs" onClick={() => setIsMobileMenuOpen(false)}>Modular Kitchen Designs</Link></li>
+                        <li><Link to="/services/living-room-interiors" onClick={() => setIsMobileMenuOpen(false)}>Living Room Interiors</Link></li>
+                        <li><Link to="/services/bedroom-interiors" onClick={() => setIsMobileMenuOpen(false)}>Bedroom Interiors</Link></li>
+                        <li><Link to="/services/wardrobes-storage" onClick={() => setIsMobileMenuOpen(false)}>Wardrobes & Storage</Link></li>
+                      </ul>
+                    </div>
+                  </li>
+
+                  {/* Category 2: Design Solutions */}
+                  <li className="mobile-category-item">
+                    <div className="mobile-category-header" onClick={() => setIsMobileDesignOpen(!isMobileDesignOpen)}>
+                      <span>DESIGN SOLUTIONS</span>
+                      <ChevronDown size={16} className={`mobile-category-arrow ${isMobileDesignOpen ? 'rotated' : ''}`} />
+                    </div>
+                    <div className={`mobile-sub-submenu-container ${isMobileDesignOpen ? 'expanded' : ''}`}>
+                      <ul className="mobile-sub-submenu-list">
+                        <li><Link to="/services/space-planning" onClick={() => setIsMobileMenuOpen(false)}>Space Planning</Link></li>
+                        <li><Link to="/services/3d-visualization" onClick={() => setIsMobileMenuOpen(false)}>3D Visualization</Link></li>
+                        <li><Link to="/services/false-ceiling-lighting" onClick={() => setIsMobileMenuOpen(false)}>False Ceiling & Lighting</Link></li>
+                        <li><Link to="/services/custom-furniture-design" onClick={() => setIsMobileMenuOpen(false)}>Custom Furniture Design</Link></li>
+                        <li><Link to="/services/material-selection" onClick={() => setIsMobileMenuOpen(false)}>Material Selection</Link></li>
+                      </ul>
+                    </div>
+                  </li>
+
+                  {/* Category 3: Specialized Services */}
+                  <li className="mobile-category-item">
+                    <div className="mobile-category-header" onClick={() => setIsMobileSpecOpen(!isMobileSpecOpen)}>
+                      <span>SPECIALIZED SERVICES</span>
+                      <ChevronDown size={16} className={`mobile-category-arrow ${isMobileSpecOpen ? 'rotated' : ''}`} />
+                    </div>
+                    <div className={`mobile-sub-submenu-container ${isMobileSpecOpen ? 'expanded' : ''}`}>
+                      <ul className="mobile-sub-submenu-list">
+                        <li><Link to="/services/renovation-remodeling" onClick={() => setIsMobileMenuOpen(false)}>Renovation & Remodeling</Link></li>
+                        <li><Link to="/services/commercial-interiors" onClick={() => setIsMobileMenuOpen(false)}>Commercial Interiors</Link></li>
+                        <li><Link to="/services/turnkey-interior-solutions" onClick={() => setIsMobileMenuOpen(false)}>Turnkey Interior Solutions</Link></li>
+                        <li><Link to="/services/consultation-planning" onClick={() => setIsMobileMenuOpen(false)}>Consultation & Planning</Link></li>
+                      </ul>
+                    </div>
+                  </li>
+
+                </ul>
+              </div>
+            </li>
+
+            <li><Link to="/projects" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Projects</Link></li>
+            <li><Link to="/design-ideas" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Design Ideas</Link></li>
+            <li><Link to="/contact" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Contact Us</Link></li>
+            <li className="mobile-consultation-li">
+              <button 
+                className="btn btn-consultation mobile-btn-consultation" 
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  onOpenModal();
+                }}
+              >
+                CONSULTATION
+              </button>
+            </li>
+          </ul>
         </div>
       </div>
     </header>
