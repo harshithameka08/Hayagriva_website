@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Play, Star, MapPin } from 'lucide-react';
+import { ArrowRight, Play, Star, MapPin, Users, Award, CheckSquare, Headphones } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import Counter from './Counter';
@@ -88,7 +88,7 @@ const Hero = () => {
           >
             <motion.div className="stat-item" variants={itemVariants}>
               <div className="stat-icon-wrapper">
-                <Star size={24} className="text-primary" />
+                <Users size={24} className="text-primary" />
               </div>
               <div className="stat-info">
                 <h3><Counter to={250} suffix="+" /></h3>
@@ -98,7 +98,7 @@ const Hero = () => {
             <div className="stat-divider"></div>
             <motion.div className="stat-item" variants={itemVariants}>
               <div className="stat-icon-wrapper">
-                <Star size={24} className="text-primary" />
+                <Award size={24} className="text-primary" />
               </div>
               <div className="stat-info">
                 <h3><Counter to={15} suffix="+ Years" /></h3>
@@ -108,7 +108,7 @@ const Hero = () => {
             <div className="stat-divider"></div>
             <motion.div className="stat-item" variants={itemVariants}>
               <div className="stat-icon-wrapper">
-                <Star size={24} className="text-primary" />
+                <CheckSquare size={24} className="text-primary" />
               </div>
               <div className="stat-info">
                 <h3><Counter to={120} suffix="+" /></h3>
@@ -118,7 +118,7 @@ const Hero = () => {
             <div className="stat-divider"></div>
             <motion.div className="stat-item" variants={itemVariants}>
               <div className="stat-icon-wrapper">
-                <Star size={24} className="text-primary" />
+                <Headphones size={24} className="text-primary" />
               </div>
               <div className="stat-info">
                 <h3><Counter to={24} suffix="/7" /></h3>

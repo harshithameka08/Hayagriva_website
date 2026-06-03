@@ -59,7 +59,7 @@
 
 .journey-year {
   font-size: 3rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--bg-cream);
   -webkit-text-stroke: 1px var(--primary);
   opacity: 0.5;

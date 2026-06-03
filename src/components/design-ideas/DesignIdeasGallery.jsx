@@ -19,14 +19,15 @@ const DesignIdeasGallery = () => {
       <div className="container">
         
         <motion.div 
-          className="premium-header"
+          className="section-header text-center"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2>Find Your Inspiration</h2>
-          <p>Immerse yourself in our curated gallery of premium design concepts, elegant color palettes, and transformative spatial arrangements.</p>
+          <span className="section-tag">DESIGN IDEAS</span>
+          <h2 className="section-title">Find Your Inspiration</h2>
+          <p className="section-subtitle mx-auto">Immerse yourself in our curated gallery of premium design concepts, elegant color palettes, and transformative spatial arrangements.</p>
         </motion.div>
 
         <motion.div 

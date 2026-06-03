@@ -65,7 +65,7 @@ const Services = () => {
           viewport={{ once: true, amount: 0.5 }}
         >
           <motion.span className="section-tag" variants={itemVariants}>OUR SERVICES</motion.span>
-          <motion.h2 className="section-title" variants={itemVariants}>End-To-End Solutions</motion.h2>
+          <motion.h2 className="section-title" variants={itemVariants}>Spaces We Transform</motion.h2>
           <motion.p className="section-subtitle mx-auto" variants={itemVariants}>
             We provide a complete range of interior design services to cater to all your styling needs, ensuring exquisite quality and satisfaction at every step.
           </motion.p>

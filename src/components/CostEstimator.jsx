@@ -164,9 +164,9 @@ const CostEstimator = () => {
       <div className="container">
         
         <div className="section-header text-center">
-          <span className="section-tag" style={{ color: '#d9774a' }}>INTERACTIVE TOOL</span>
-          <h2 className="section-title" style={{ fontWeight: '400', fontSize: '2.5rem' }}>Custom space cost estimates</h2>
-          <p className="section-subtitle mx-auto" style={{ maxWidth: '700px', fontSize: '1rem', color: '#888' }}>
+          <span className="section-tag">INTERACTIVE TOOL</span>
+          <h2 className="section-title">Custom Space Cost Estimates</h2>
+          <p className="section-subtitle mx-auto" style={{ maxWidth: '700px' }}>
             Configure your property parameters to generate a realistic, tailored pricing matrix compiled dynamically using our updated local material indices.
           </p>
         </div>

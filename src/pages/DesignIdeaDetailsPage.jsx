@@ -58,8 +58,8 @@ const DesignIdeaDetailsPage = () => {
               transition={{ duration: 0.6 }}
             >
               <div className="philosophy-header">
-                <span className="editorial-label">01 // The Vision</span>
-                <h2>Design Philosophy</h2>
+                <span className="section-tag">01 // The Vision</span>
+                <h2 className="section-title">Design Philosophy</h2>
               </div>
               <div className="philosophy-content">
                 <p>
@@ -77,8 +77,8 @@ const DesignIdeaDetailsPage = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               <div className="elements-header">
-                <span className="editorial-label">02 // The Details</span>
-                <h2>Key Design Elements</h2>
+                <span className="section-tag">02 // The Details</span>
+                <h2 className="section-title">Key Design Elements</h2>
               </div>
               <div className="premium-features-vertical">
                 {idea.features.map((feature, idx) => (
@@ -157,7 +157,40 @@ const DesignIdeaDetailsPage = () => {
               </ul>
             </motion.div>
           </div>
+        </div>
 
+        <div className="container">
+          <motion.div 
+            className="idea-gallery-section"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+            style={{ marginTop: '4rem' }}
+          >
+            <div className="gallery-header">
+              <span className="section-tag">03 // Gallery</span>
+              <h2 className="section-title">Visual Inspiration</h2>
+            </div>
+            <div className="idea-image-grid">
+              <div className="gallery-item item-main">
+                <img src="/images/about_interior_1_1780385035171.png" alt="Design Detail 1" />
+                <div className="gallery-overlay"><span>01 / Concept View</span></div>
+              </div>
+              <div className="gallery-item item-top-right">
+                <img src="/images/about_interior_2_1780385050253.png" alt="Design Detail 2" />
+                <div className="gallery-overlay"><span>02 / Texture Detail</span></div>
+              </div>
+              <div className="gallery-item item-bottom-right">
+                <img src="/images/project_office.png" alt="Design Detail 4" />
+                <div className="gallery-overlay"><span>03 / Lighting Accent</span></div>
+              </div>
+              <div className="gallery-item item-wide">
+                <img src="/images/about_interior_3_1780385064092.png" alt="Design Detail 3" />
+                <div className="gallery-overlay"><span>04 / Panoramic Perspective</span></div>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 

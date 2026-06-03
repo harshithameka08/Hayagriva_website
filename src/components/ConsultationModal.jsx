@@ -75,7 +75,7 @@ const ConsultationModal = ({ isOpen, onClose }) => {
               <input
                 type="text"
                 name="fullName"
-                placeholder="Suhasini Reddy"
+                placeholder="Full Name"
                 value={formData.fullName}
                 onChange={handleChange}
                 onKeyDown={allowAlphabetsOnly}
@@ -101,7 +101,7 @@ const ConsultationModal = ({ isOpen, onClose }) => {
                 <input
                   type="tel"
                   name="mobile"
-                  placeholder="99880 99880"
+                  placeholder="Enter phone number"
                   value={formData.mobile}
                   onChange={handleChange}
                   onKeyDown={allowNumbersOnly}
@@ -116,7 +116,7 @@ const ConsultationModal = ({ isOpen, onClose }) => {
               <input
                 type="email"
                 name="email"
-                placeholder="name@domain.com"
+                placeholder="Enter your email address"
                 value={formData.email}
                 onChange={handleChange}
                 required
@@ -149,7 +149,7 @@ const ConsultationModal = ({ isOpen, onClose }) => {
                 <input
                   type="text"
                   name="areaSite"
-                  placeholder="Jubilee Hills"
+                  placeholder="Location / Area"
                   value={formData.areaSite}
                   onChange={handleChange}
                 />

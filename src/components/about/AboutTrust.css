@@ -26,14 +26,15 @@
 
 .trust-title {
   font-size: 2.5rem;
-  font-weight: 800;
-  margin-bottom: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
   line-height: 1.2;
+  color: var(--secondary);
 }
 
 .trust-desc {
   color: var(--text-muted);
-  line-height: 1.8;
+  line-height: 1.6;
   margin-bottom: 1.5rem;
 }
 
@@ -48,7 +49,7 @@
 
 .trust-stat-item h3 {
   font-size: 2.5rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--secondary);
   margin-bottom: 0.25rem;
 }

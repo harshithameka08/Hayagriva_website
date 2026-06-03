@@ -6,9 +6,9 @@
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
-  gap: 1rem;
-  margin-bottom: 0.75rem;
+  grid-template-columns: 2.2fr 1fr 1fr 1.5fr;
+  gap: 2.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .footer-logo {
@@ -54,7 +54,7 @@
   font-size: 1rem;
   font-weight: 700;
   color: var(--secondary);
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.8rem;
 }
 
 .footer-links, .contact-info {
@@ -62,7 +62,7 @@
 }
 
 .footer-links li {
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.5rem;
 }
 
 .footer-links a {
@@ -77,16 +77,17 @@
 
 .contact-info li {
   display: flex;
-  gap: 0.6rem;
-  margin-bottom: 0.5rem;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.8rem;
   color: var(--text-muted);
   font-size: 0.85rem;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .contact-info li .text-primary {
   flex-shrink: 0;
-  margin-top: 2px;
+  margin-top: 3px;
 }
 
 .contact-info a {
@@ -101,7 +102,7 @@
 }
 
 .footer-bottom {
-  padding: 0.6rem 0;
+  padding: 1.5rem 0;
   text-align: left;
   border-top: 1px solid var(--border-color);
   color: var(--text-muted);
@@ -111,11 +112,13 @@
 @media (max-width: 1024px) {
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 }
 
 @media (max-width: 576px) {
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 }

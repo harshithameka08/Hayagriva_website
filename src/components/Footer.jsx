@@ -12,10 +12,10 @@ const Footer = () => {
           
           <div className="footer-col brand-col">
             <a href="/" className="logo footer-logo">
-              <img src="/images/Hayagriva_logo.png" alt="Hayagriva Logo" className="logo-image" style={{ height: '55px', transform: 'scale(1.5)', transformOrigin: 'left center' }} />
+              <img src="/images/Hayagriva_logo.png" alt="Hayagriva Logo" className="logo-image" style={{ height: '70px', transform: 'scale(2.0)', transformOrigin: 'left center' }} />
             </a>
             <p className="footer-text">
-              Transforming spaces into stunning realities through bespoke interior design, sustainable practices, and an unwavering commitment to aesthetics.
+              Crafting bespoke interiors with elegance, precision, and an unwavering eye for beauty.
             </p>
             <div className="social-links">
               <a href="#" aria-label="LinkedIn"><FaLinkedinIn size={18} /></a>
@@ -56,8 +56,8 @@ const Footer = () => {
             <ul className="contact-info">
               <li>
                 <MapPin size={18} className="text-primary" />
-                <a href="https://maps.google.com/?q=Road+No+36,+Jubilee+Hills,+Hyderabad,+Telangana+500033" target="_blank" rel="noopener noreferrer">
-                  Road No 36, Jubilee Hills<br/>Hyderabad, Telangana 500033
+                <a href="https://maps.google.com/?q=C162,+1st+Phase+Allwyn+Colony,+Kukatpally,+Hyderabad,+500072" target="_blank" rel="noopener noreferrer">
+                  C162, 1st Phase Allwyn Colony<br/>Kukatpally, Hyderabad, 500072
                 </a>
               </li>
               <li>

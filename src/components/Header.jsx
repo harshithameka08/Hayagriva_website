@@ -8,7 +8,7 @@ const Header = ({ onOpenModal }) => {
   const isHome = location.pathname === '/';
   const isAbout = location.pathname === '/about';
   const isServices = location.pathname.startsWith('/services');
-  const isProjects = location.pathname === '/projects';
+  const isProjects = location.pathname.startsWith('/projects');
   const isDesignIdeas = location.pathname.startsWith('/design-ideas');
   const isContact = location.pathname === '/contact';
   const [isMegaMenuOpen, setIsMegaMenuOpen] = useState(false);
